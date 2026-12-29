@@ -1,0 +1,10 @@
+.DS_Store
+
+# Собранное приложение и артефакты
+RadiaCodeMonitor.app/
+*.zip
+
+# Временные файлы
+.build/
+*.swp
+*~
